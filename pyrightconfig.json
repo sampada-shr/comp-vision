@@ -1,0 +1,12 @@
+{
+  "venvPath": "cv_basics",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "executionEnvironments": [
+    {
+      "root": "cv_basics",
+      "extraPaths": ["cv_basics/.venv/Lib/site-packages"]
+    }
+  ]
+}
